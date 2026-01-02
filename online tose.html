@@ -1,0 +1,64 @@
+Online Toss App :
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Toss App</title>
+    <style>
+        body{
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            height: 100vh;
+            align-items: center;
+        }
+        img{
+            width: 300px;
+            height: 300px;
+        }
+        button{
+            padding: 10px 24px;
+            background-color: #621c49;
+            color: white;
+            border-radius: 4px;
+            border:  1px solid #D31c92;
+            font-size: x-large;
+            cursor: pointer;
+        }
+        span{
+            color: #D31c92;
+        }
+    </style>
+</head>
+<body>
+    <h1>Heads or Tails</h1>
+    <p>Flip a virtual coin with this online and free app.</p>
+    <b>count the many times are used</b>
+    <span>Thanks! start Now</span>
+    <img src="https://flipsimu.com/static/coin-image-big-b4e8096a3ec8ecc2b96d5998f19bda6c.png"/>
+    <button onclick="Toss()">Flip the coin</button>
+    <script>
+    let head_count=0
+    let tail_count=0
+        function Toss(){
+        let image_ele= document.querySelector("img")
+        let span_ele= document.querySelector("span")
+       let randNum= Math.round(Math.random()*100)
+       if(randNum%2==0){
+        head_count+=1
+        image_ele.src="https://flip-a-coin-tosser.com/indian-coin/coin-heads.png"
+        span_ele.innerHTML=`Heads:${head_count}   Tails: ${tail_count}`
+
+
+       }else{
+        tail_count+=1
+        image_ele.src="https://romjee.com/cdn/shop/files/HEAD-TAIL-TOSSING-COIN.jpg?v=1718558075"
+         span_ele.innerHTML=`Heads:${head_count}   Tails: ${tail_count}`
+       }
+        }
+    </script>
+</body>
+</html>
+
